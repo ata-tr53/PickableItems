@@ -1,5 +1,10 @@
 # PickableItems
 
+[![release](https://img.shields.io/github/v/release/ata-tr53/PickableItems)](https://github.com/ata-tr53/PickableItems/releases)
+[![license](https://img.shields.io/github/license/ata-tr53/PickableItems)](LICENSE)
+[![](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Fata-tr53%2FPickableItems%2Fbadge%3Ftype%3Dswift-versions)](https://swiftpackageindex.com/ata-tr53/PickableItems)
+[![](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Fata-tr53%2FPickableItems%2Fbadge%3Ftype%3Dplatforms)](https://swiftpackageindex.com/ata-tr53/PickableItems)
+
 A lightweight SwiftUI package that adds a searchable, fuzzy-matched keyboard accessory bar for picking tags, categories, assignees, or any custom model directly above the keyboard.
 
 ## Features
